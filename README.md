@@ -7,6 +7,10 @@ This project demonstrates an **obfuscated PowerShell reverse shell (backdoor)** 
 
 ***
 
+- Wokring PoC: [Click here](https://drive.google.com/file/d/1iTEkN10lV6p9HQgOGtA8Kal_eJSIBo4s/view?usp=drive_link)
+
+***
+
 ### Components
 
 - **backdoor.ps1**
